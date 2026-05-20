@@ -1,0 +1,16 @@
+{
+  "app": "原物料風險告警",
+  "subcategory": "raw_material_risk",
+  "items": [
+    {
+      "name": "示範項目 A",
+      "status": "正常",
+      "note": "可 demo 的範例資料"
+    },
+    {
+      "name": "示範項目 B",
+      "status": "注意",
+      "note": "用於驗證 UI 與 fallback"
+    }
+  ]
+}
